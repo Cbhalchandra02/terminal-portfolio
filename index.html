@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111315"><title>Bhalchandra Chaudhari — Developer Portfolio</title>
+<style>
+:root{--bg:#111315;--panel:#181b1f;--panel2:#202429;--line:#30363d;--text:#d7dae0;--muted:#8b949e;--green:#7ee787;--blue:#79c0ff;--purple:#d2a8ff;--yellow:#e3b341}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.app{min-height:100vh;display:flex;flex-direction:column}.top{height:42px;background:#0d1012;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 14px;gap:9px;color:var(--muted);font-size:12px}
+.dot{width:10px;height:10px;border-radius:50%;background:#50565e}.top .name{margin-left:10px}
+.layout{display:grid;grid-template-columns:235px 1fr;min-height:calc(100vh - 70px)}
+.side{background:#14171a;border-right:1px solid var(--line);padding:18px 12px}.side h3{font-size:11px;color:var(--muted);font-weight:500;letter-spacing:.12em;margin:5px 8px 12px}
+.nav{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:6px;color:var(--text);cursor:pointer;margin:2px 0}.nav:hover,.nav.active{background:#242a30}.ico{width:18px;color:var(--blue);text-align:center}
+.sidecard{border-top:1px solid var(--line);margin-top:22px;padding:16px 8px;color:var(--muted);font-size:12px}.green{color:var(--green)}.muted{color:var(--muted)}
+.workspace{min-width:0;display:flex;flex-direction:column}.tabs{height:42px;background:#16191d;border-bottom:1px solid var(--line);display:flex;align-items:stretch;overflow:auto}
+.tab{padding:10px 16px;border-right:1px solid var(--line);color:var(--muted);white-space:nowrap;cursor:pointer}.tab.active{background:var(--bg);color:var(--text);border-top:2px solid var(--yellow)}
+.content{max-width:1050px;width:100%;padding:34px clamp(18px,4vw,52px);margin:0 auto;flex:1}
+.path{font-size:12px;color:var(--muted);margin-bottom:25px}.hero h1{font-size:clamp(26px,4vw,42px);margin:0;color:#f0f3f6;letter-spacing:-.04em}.hero h1 span{color:var(--green)}.role{font-size:15px;color:var(--blue);margin:9px 0 16px}.intro{max-width:760px;color:#b7bec8;font-family:system-ui,sans-serif;font-size:15px;line-height:1.75}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 30px}.btn{border:1px solid var(--line);background:var(--panel);padding:8px 13px;border-radius:6px;color:var(--text);font:12px inherit}.btn:hover{border-color:var(--blue);text-decoration:none}
+.section-title{font-size:13px;color:var(--green);font-weight:500;margin:30px 0 12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px}.card h3{font-size:14px;margin:0 0 7px;color:var(--blue)}.card p{font-family:system-ui,sans-serif;color:#b7bec8;font-size:13px;margin:0 0 12px}.tags{font-size:11px;color:var(--green);word-spacing:8px}
+.terminal{background:#0b0e10;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:12px}.termhead{padding:8px 12px;background:#171b20;color:var(--muted);font-size:11px;border-bottom:1px solid var(--line)}
+#output{padding:14px 16px;min-height:145px;max-height:330px;overflow:auto;white-space:pre-wrap;color:#c9d1d9;font-size:13px}
+.promptrow{display:flex;gap:9px;padding:0 16px 14px;align-items:center}.prompt{color:var(--green);white-space:nowrap}input{background:transparent;border:0;outline:0;color:var(--text);font:inherit;flex:1;min-width:0}
+.status{height:28px;background:#176b45;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:11px}
+.hidden{display:none}.foot{font-size:11px;color:var(--muted);margin-top:30px}
+@media(max-width:720px){.layout{grid-template-columns:1fr}.side{display:none}.grid{grid-template-columns:1fr}.content{padding-top:24px}}
+</style></head>
+<body><div class="app">
+<div class="top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="name">bhalchandra — portfolio workspace</span></div>
+<div class="layout">
+<aside class="side"><h3>EXPLORER</h3>
+<div class="nav active" data-page="home"><span class="ico">⌂</span> portfolio.md</div>
+<div class="nav" data-page="projects"><span class="ico">▣</span> projects/</div>
+<div class="nav" data-page="experience"><span class="ico">◷</span> experience.md</div>
+<div class="nav" data-page="skills"><span class="ico">⌘</span> skills.json</div>
+<div class="nav" data-page="terminal"><span class="ico">&gt;_</span> terminal</div>
+<div class="sidecard"><div class="green">● Available for research</div><p>HPC · GPU systems<br>Quantitative computing<br>Mumbai, India</p><a href="https://github.com/Cbhalchandra02" target="_blank">GitHub ↗</a></div>
+</aside>
+<section class="workspace">
+<div class="tabs"><div class="tab active" data-page="home">⌂ portfolio.md</div><div class="tab" data-page="projects">▣ projects</div><div class="tab" data-page="terminal">&gt;_ terminal</div></div>
+<main class="content">
+<div class="page" id="home"><div class="path">~/bhalchandra/portfolio.md</div><div class="hero"><h1>Bhalchandra <span>Chaudhari</span></h1><div class="role">HPC Systems Lead · Quantitative Researcher · IIT Bombay</div><p class="intro">I work at the intersection of high-performance computing, Linux/GPU systems engineering, and quantitative research. My interests include GPU acceleration, scalable numerical optimization, financial graph modelling, and high-frequency market microstructure.</p>
+<div class="actions"><a class="btn" href="https://github.com/Cbhalchandra02" target="_blank">GitHub profile ↗</a><a class="btn" href="https://www.linkedin.com/in/bhalchandra-chaudhari-0bc0/" target="_blank">LinkedIn ↗</a><a class="btn" href="mailto:bhalchandrachaudhari178@gmail.com">Email ↗</a></div></div>
+<div class="section-title">// CURRENT FOCUS · 2026—PRESENT</div><div class="grid">
+<div class="card"><h3>GPU-Accelerated Financial Graph &amp; Co-Jump Estimation</h3><p>MM Student-t precision graph learning and Mixed-SCORE spectral community recovery using CuPy/BLAS matrix kernels. Reported 0.0376 MAE across 2,000 simulated equities and 39,000 intraday intervals.</p><div class="tags">Python CUDA CuPy BLAS</div></div>
+<div class="card"><h3>MOCCM Quantitative Research Cluster</h3><p>Five-node Linux/GPU compute environment, partitioned to separate high-frequency market analytics from statistical and banking risk workloads.</p><div class="tags">Linux Slurm Spack GPU</div></div>
+<div class="card"><h3>MOCCM Research Web Platform</h3><p>Architected and deployed the centre's public research portal.</p><div class="tags">Python Flask JavaScript HTML CSS</div></div>
+</div>
+<div class="section-title">// QUICK TERMINAL</div><div class="terminal"><div class="termhead">bash — interactive portfolio shell (simulated)</div><div id="output">Welcome, visitor.\nType 'help' to explore Bhalchandra's portfolio.</div><div class="promptrow"><span class="prompt">visitor@bhalchandra:~$</span><input id="cmd" autocomplete="off" spellcheck="false" placeholder="try: help"></div></div>
+<div class="foot">© <span id="year"></span> Bhalchandra Chaudhari · Built as a static GitHub Pages site.</div></div>
+<div class="page hidden" id="projects"><div class="path">~/bhalchandra/projects/</div><h2>Selected projects</h2><p class="muted">Current research and systems work, followed by selected previous projects.</p><div class="grid">
+<div class="card"><h3>GPU-Accelerated Heavy-Tailed Financial Graph &amp; Co-Jump Estimation</h3><p>2026–Present · Majorization-Minimization Student-t precision graph learning and Mixed-SCORE spectral community recovery.</p><div class="tags">Python · CUDA · CuPy</div></div>
+<div class="card"><h3>MOCCM Quantitative Research Cluster Architecture</h3><p>2026–Present · Five-node Linux/GPU environment with Slurm partitions and reproducible Spack software stacks.</p><div class="tags">Linux · Slurm · Spack</div></div>
+<div class="card"><h3>MOCCM Official Research Web Platform</h3><p>2026 · Public research portal independently architected and deployed.</p><div class="tags">Flask · JavaScript · CSS</div></div>
+<div class="card"><h3>HPCVerse — Institutional Supercomputing Portal</h3><p>2024–2026 · IIT Bombay portal with Slurm telemetry, usage analytics, node metrics, documentation, and onboarding.</p><div class="tags">Python · HPC · Web</div></div>
+<div class="card"><h3>Browser-Based Web Terminal for Cluster Job Submission</h3><p>2025–2026 · Flask/WebSockets interface for batch/GPU workload submission, live Slurm telemetry, and remote dataset management.</p><div class="tags">Flask · WebSockets · Slurm</div></div>
+</div></div>
+<div class="page hidden" id="experience"><div class="path">~/bhalchandra/experience.md</div><h2>Experience</h2><div class="card"><h3>HPC Systems Lead and Quantitative Researcher — MOCCM, IIT Bombay</h3><p>September 2026 – Present</p><p>Lead architecture and deployment of a multi-node Linux/GPU research cluster; designed a partitioned five-node cluster managed via Slurm and Spack; architected and deployed the centre's research web platform.</p></div><br><div class="card"><h3>Project Technical Assistant, HPC — Computing Complex, IIT Bombay</h3><p>October 2024 – September 2026</p><p>Supported Param Rudra, Prajna, and Praganak; worked with NVIDIA DGX A100, A100, A40, L4, and L40S systems; configured Slurm, CUDA, numerical libraries, and driver stacks.</p></div><br><div class="card"><h3>Software Developer Intern, HPC Systems — IIT Bombay</h3><p>May 2023 – August 2023</p><p>Developed Python and Bash utilities for cluster utilization monitoring, Slurm log parsing, queue diagnostics, and CPU-hour accounting.</p></div></div>
+<div class="page hidden" id="skills"><div class="path">~/bhalchandra/skills.json</div><h2>Technical toolkit</h2><div class="card"><p><span class="green">HPC &amp; GPU:</span> Slurm, Spack, Linux (RHEL, Ubuntu, CentOS), CUDA, GPU driver stacks, parallel storage, environment modules, cluster telemetry and profiling.</p><p><span class="green">Hardware:</span> NVIDIA DGX A100, A100, A40, L4, L40S; Intel Xeon and AMD EPYC multi-node clusters.</p><p><span class="green">Programming &amp; data:</span> Python, NumPy, SciPy, Pandas, CuPy, PyTorch, Bash, SQL, C/C++ (foundational), JavaScript, HTML5, CSS3.</p><p><span class="green">Frameworks &amp; tools:</span> Flask, WebSockets, Git, GitHub, Gitea, SSH and remote compute workflows.</p></div></div>
+<div class="page hidden" id="terminal"><div class="path">~/bhalchandra/terminal/</div><h2>Interactive terminal</h2><p class="muted">A portfolio command simulator. It does not execute operating-system commands.</p><div class="terminal"><div class="termhead">visitor shell</div><div id="output2">Type 'help' to begin.</div><div class="promptrow"><span class="prompt">visitor@bhalchandra:~$</span><input id="cmd2" autocomplete="off" spellcheck="false" placeholder="help"></div></div></div>
+</main></section></div>
+<div class="status"><span>● Portfolio workspace</span><span>UTF-8 · HTML · CSS · JavaScript</span></div></div>
+<script>
+const pages=[...document.querySelectorAll(".page")], navs=[...document.querySelectorAll("[data-page]")];
+function showPage(id){pages.forEach(p=>p.classList.toggle("hidden",p.id!==id));navs.forEach(n=>n.classList.toggle("active",n.dataset.page===id));}
+navs.forEach(n=>n.addEventListener("click",()=>showPage(n.dataset.page)));
+document.querySelector("#year").textContent=new Date().getFullYear();
+const responses={
+help:"Available commands:\n  help          Show this help\n  whoami        Professional profile\n  projects      Current and selected projects\n  experience    Work history\n  skills        Technical toolkit\n  education     Academic background\n  contact       Contact links\n  clear         Clear terminal",
+whoami:"Bhalchandra Chaudhari\nHPC Systems Lead and Quantitative Researcher at MOCCM, IIT Bombay.\nFocus: HPC, Linux/GPU systems, scalable optimization, financial graph modelling and high-frequency market microstructure.",
+projects:"CURRENT · 2026–PRESENT\n1. GPU-Accelerated Heavy-Tailed Financial Graph & Co-Jump Estimation — Python/CUDA/CuPy; reported 0.0376 MAE.\n2. MOCCM Quantitative Research Cluster — five-node Linux/GPU environment using Slurm and Spack.\n3. MOCCM Official Research Web Platform — Python/Flask/JavaScript.\n\nPREVIOUS\n4. HPCVerse — Institutional Supercomputing Portal (2024–2026).\n5. Browser-Based Web Terminal for Cluster Job Submission (2025–2026).",
+experience:"HPC Systems Lead and Quantitative Researcher — MOCCM, IIT Bombay | Sep 2026–Present\nProject Technical Assistant, HPC — Computing Complex, IIT Bombay | Oct 2024–Sep 2026\nSoftware Developer Intern, HPC Systems — IIT Bombay | May 2023–Aug 2023",
+skills:"HPC: Slurm, Spack, Linux, CUDA, parallel storage, cluster telemetry.\nProgramming: Python, NumPy, SciPy, Pandas, CuPy, PyTorch, Bash, SQL, C/C++ (foundational), JavaScript.\nFrameworks: Flask, WebSockets. Tools: Git, GitHub, Gitea, SSH.",
+education:"B.Sc. Computer Science — MIT World Peace University, Pune (2021–2024), CGPA 8.95/10.\nMCA (Open & Distance Learning) — IGNOU (2025–Present).",
+contact:"Email: bhalchandrachaudhari178@gmail.com\nGitHub: https://github.com/Cbhalchandra02\nLinkedIn: https://www.linkedin.com/in/bhalchandra-chaudhari-0bc0/"
+};
+function attach(inputId,outId){const inp=document.getElementById(inputId),out=document.getElementById(outId);inp.addEventListener("keydown",e=>{if(e.key!=="Enter")return;const raw=inp.value.trim(),c=raw.toLowerCase();inp.value="";if(!raw)return;if(c==="clear"){out.textContent="";return;}out.textContent+="\n\nvisitor@bhalchandra:~$ "+raw+"\n"+(responses[c]||"command not found: "+c+". Type 'help'.");out.scrollTop=out.scrollHeight;});}
+attach("cmd","output");attach("cmd2","output2");
+</script></body></html>
